@@ -1,10 +1,10 @@
 # 🌤️ Live Hong Kong Weather Forecast
 
-*Last updated automatically: **2026-12-27 22:36 HKT***
+*Last updated automatically: **2026-12-28 03:45 HKT***
 
 | Date | Weekday | Temp (°C) | Humidity | Forecast |
 | :--- | :--- | :--- | :--- | :--- |
-| 20261228 | Monday | 11°C - 17°C | 40% - 75% | Fine at first. Cold and dry. Becoming cloudy. |
+| 20261228 | Monday | 11°C - 17°C | 35% - 75% | Cold in the morning. Very dry at first. Mainly cloudy. Sunny periods during the day. |
 | 20261229 | Tuesday | 16°C - 20°C | 60% - 85% | Mainly cloudy. One or two light rain patches in the morning and at night. Bright periods during the day. |
 | 20261230 | Wednesday | 19°C - 22°C | 65% - 90% | Mainly cloudy. One or two rain patches in the morning and at night. Bright periods during the day. |
 | 20261231 | Thursday | 20°C - 24°C | 65% - 95% | Mainly cloudy. One or two light rain patches at first. Warm with sunny periods during the day. Visibility relatively low in the morning and at night. |
